@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# 本地运行产物
+bridge-log.txt
+.bridge-state.json
+
+# 个人数据（本仓库只放脚本，不放数据）
+data.json
+data.backup.json
+data2.json
+data3.json
+*.backup.json
+tasks.md
+
+# 第三方程序与打包文件（不随仓库分发）
+PaperTodo*.exe
+*.zip
+*.7z

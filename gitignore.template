@@ -1,0 +1,7 @@
+# 白名单：只同步待办数据，其余文件一律不进仓库
+*
+!.gitignore
+!data.json
+!data.backup.json
+!tasks.md
+!bridge.py
